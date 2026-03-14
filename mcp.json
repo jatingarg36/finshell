@@ -1,0 +1,18 @@
+{
+
+  "mcpServers": {
+      "growwmcp": {
+          "command": "npx",
+          "args": [
+            "mcp-remote@0.1.18",
+              "https://mcp.groww.in/mcp",
+              "52155"
+          ]
+      },
+      "kite": {
+            "command": "npx",
+            "args": ["mcp-remote", "https://mcp.kite.trade/mcp"]
+        }
+  }
+
+}
