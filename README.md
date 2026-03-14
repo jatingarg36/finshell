@@ -1,57 +1,43 @@
-## Portfolio Analysis Strategy Agent
+# Portfolio Analysis Strategy Agent
 
-**Goal**: Give you a smart, structured portfolio review with minimum setup.
+**Goal**: Get a smart, structured portfolio review with minimum setup.
 
-This repo ships a ready-made agent skill (`SKILL.md`) plus some helper files. You just plug it
-into your editor and start asking portfolio questions.
-
----
-
-### 1. Quick Install (Cursor / Codex-style editors)
-
-- **One-liner via `npx` (global install)**  
-  Replace `<GIT_REPO_URL>` with the HTTPS URL of this repo:
-
-  ```bash
-  npx degit <GIT_REPO_URL> /tmp/finshell-skill && \
-    mkdir -p ~/.cursor/skills/portfolio-analysis && \
-    cp -r /tmp/finshell-skill/skill/portfolio-analysis/* ~/.cursor/skills/portfolio-analysis
-  ```
-
-- **Option A – Project only**
-  - Open this repo as a project in your editor.
-  - Make sure your editor is configured to discover skills from the project (for Cursor this is automatic).
-
-- **Option B – Reuse in many projects**
-  - Copy the `skill/portfolio-analysis` folder into your global skills location, for example:
-    - `~/.cursor/skills/portfolio-analysis` or
-    - `~/.agents/skills/portfolio-analysis`
-  - Restart / reload the editor.
-
-The agent should appear with the name **“Portfolio Analysis Strategy”**.
+This repo provides a ready-made agent skill (`SKILL.md`) and helper files. Plug it into your editor to start asking portfolio-related questions.
 
 ---
 
-### 2. MCP (Optional, already wired)
+## 1. Quick Install (Cursor / Codex-style editors)
 
-- This repo already includes an `mcp.json` that wires in MCP servers (e.g. Groww, Kite).
-- If your editor supports project MCP config, simply open this repo and it will usually pick that up.
-- If your editor needs MCP config elsewhere, just copy `mcp.json` from this repo to the location it expects.
+Run this command to install the skill globally:
 
-You can leave `mcp.json` as‑is unless you know you want to point to different servers.
+```bash
+npx degit jatingarg36/finshell/skill/portfolio-analysis ~/.cursor/skills/portfolio-analysis
+```
+
+**Alternative Installation Methods:**
+- **Project Only**: Open this repo in your editor. Skills are discovered automatically in supported editors (like Cursor).
+- **Manual Global Install**: Copy the `skill/portfolio-analysis` folder to `~/.cursor/skills/portfolio-analysis` or `~/.agents/skills/portfolio-analysis`.
+
+*Note: Restart your editor and select the **"Portfolio Analysis Strategy"** agent to begin.*
 
 ---
 
-### 3. Use the Skill
+## 2. MCP Configuration (Optional)
+
+This repo includes an `mcp.json` file pre-configured for Financial MCP servers (e.g., Groww, Kite). 
+- If your editor supports project-level MCP configurations, opening this repo is enough.
+- Otherwise, copy `mcp.json` to your editor's expected MCP configuration path.
+
+---
+
+## 3. How to Use
 
 1. Select the **Portfolio Analysis Strategy** agent in your editor.
-2. Tell it:
-   - What you hold (assets, cash, SIPs, etc.).
-   - Your horizon, risk appetite, and any constraints.
-3. Ask what you want, for example:
-   - "Review my portfolio risk and concentration."
-   - "Given this portfolio and a 10-year horizon, what should I change?"
+2. Share your context:
+   - What you currently hold (assets, cash, SIPs, etc.).
+   - Your investment horizon, risk appetite, and constraints.
+3. Ask for an analysis, for example:
+   - *"Review my portfolio risk and concentration."*
+   - *"Given this portfolio and a 10-year horizon, what should I change?"*
 
-The agent handles the internal steps (data intake, context clarification, modular analysis, output)
-for you, and ends with a suggested **next time you should run this again**.
-
+The agent handles data intake, modular analysis, and provides actionable output, including a suggestion on when to review again.
