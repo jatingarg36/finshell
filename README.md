@@ -11,12 +11,12 @@ This repo provides a ready-made agent skill (`SKILL.md`) and helper files. Plug 
 Run this command to install the skill globally:
 
 ```bash
-npx degit jatingarg36/finshell/skill/portfolio-analysis ~/.cursor/skills/portfolio-analysis
+npx skills add https://github.com/jatingarg36/finshell/skills --skill portfolio-analysis
 ```
 
 **Alternative Installation Methods:**
 - **Project Only**: Open this repo in your editor. Skills are discovered automatically in supported editors (like Cursor).
-- **Manual Global Install**: Copy the `skill/portfolio-analysis` folder to `~/.cursor/skills/portfolio-analysis` or `~/.agents/skills/portfolio-analysis`.
+- **Manual Global Install**: Copy the `skills/portfolio-analysis` folder to `~/.cursor/skills/portfolio-analysis` or `~/.agents/skills/portfolio-analysis`.
 
 *Note: Restart your editor and select the **"Portfolio Analysis Strategy"** agent to begin.*
 
