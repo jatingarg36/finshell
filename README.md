@@ -2,7 +2,12 @@
 
 **Goal**: Get a smart, structured portfolio review with minimum setup.
 
-This repo provides a ready-made agent skill (`SKILL.md`) and helper files. Plug it into your editor to start asking portfolio-related questions.
+**What this skill does**
+- Acts as a **Senior Portfolio Risk Manager & Tactical Strategist**.
+- Walks through your holdings, risk, horizon, and liquidity step by step.
+- Runs modular checks (crisis risk, dry‑powder usage, SIP audit, horizon fit, action plan).
+- Outputs a clear, prioritized set of actions and when you should revisit the analysis.
+
 
 ---
 
@@ -11,7 +16,7 @@ This repo provides a ready-made agent skill (`SKILL.md`) and helper files. Plug 
 Run this command to install the skill globally:
 
 ```bash
-npx skills add https://github.com/jatingarg36/finshell/skills --skill portfolio-analysis
+npx degit jatingarg36/finshell/skills/portfolio-analysis ~/.cursor/skills/portfolio-analysis
 ```
 
 **Alternative Installation Methods:**
